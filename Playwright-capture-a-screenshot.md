@@ -1,0 +1,1 @@
+await Page.ScreenshotAsync(new PageScreenshotOptions { Path = Directory.GetParent(Environment.CurrentDirectory).Parent.Parent + "\\screenshot\\fullpage.png" });
